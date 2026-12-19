@@ -1,3 +1,5 @@
+! ТАК ДЕЛАТЬ НЕ НАДО, ОСТАВИЛ НА ПАМЯТЬ) ПАЯЙТЕ ЛУЧШЕ НА lm334z
+
 # tDCS_arduino_simplest
 
 to make this tDCS you need only arduino, resistor, capasitor and crocodile connectors
